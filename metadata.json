@@ -1,0 +1,6 @@
+{
+  "name": "Gstore — Luxury Skincare & Cosmetics",
+  "description": "Curated luxury skincare, serums, and clean cosmetics boutique in Egypt with bilingual Arabic/English support and EGP checkout.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
